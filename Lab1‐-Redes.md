@@ -1,96 +1,68 @@
-Implementación de Red Doméstica para Anita Pérez
+# Implementación de Red Doméstica para Anita Pérez y su familia
 
-Resumen
+## Resumen
+Este documento describe el diseño e implementación de una red doméstica para la familia de Anita Pérez, garantizando el acceso estable y seguro a Netflix desde sus dispositivos. La implementación se realizó mediante **CISCO Packet Tracer**, aplicando conceptos de redes, topologías, arquitecturas, servicios y protocolos. Se presentan los procedimientos seguidos, los retos enfrentados y las soluciones adoptadas.
 
-Este documento describe el diseño e implementación de una red doméstica para la familia de Anita Pérez, garantizando el acceso estable y seguro a Netflix desde sus dispositivos. La implementación se realizó mediante CISCO Packet Tracer, aplicando conceptos de redes, topologías, arquitecturas, servicios y protocolos. Se presentan los procedimientos seguidos, los retos enfrentados y las soluciones adoptadas.
+## Introducción
+El acceso a servicios de streaming en el hogar requiere una infraestructura de red eficiente. Este proyecto tiene como objetivo diseñar y configurar una red doméstica con conectividad inalámbrica, asegurando estabilidad y seguridad en la conexión a Netflix. Se utilizó **CISCO Packet Tracer** para simular y verificar el correcto funcionamiento de la red.
 
-Introducción
-
-El acceso a servicios de streaming en el hogar requiere una infraestructura de red eficiente. Este proyecto tiene como objetivo diseñar y configurar una red doméstica con conectividad inalámbrica, asegurando estabilidad y seguridad en la conexión a Netflix. Se utilizó CISCO Packet Tracer para simular y verificar el correcto funcionamiento de la red.
-
-Elementos de la Red
-
+## Elementos de la Red
 La red se conforma de los siguientes dispositivos:
 
-Dispositivos finales
+### Dispositivos finales
+- **Laptop-PT**
+- **PC-PT**
+- **SMARTPHONE-PT**
 
-Laptop-PT
+### Dispositivos de red
+- **WRT300N** (Router Inalámbrico)
+- **Server-PT** (Servidor para DNS y DHCP)
+- **Cable-Modem-PT** (Conexión a Internet)
+- **Cloud-PT** (Simulación de la red WAN)
 
-PC-PT
+## Tipos de Redes
+Se configuró una **WLAN (Red de Área Local Inalámbrica)** para la conectividad inalámbrica de los dispositivos.
 
-SMARTPHONE-PT
+## Topología de la Red
+Se implementó una **topología en árbol**, con el router WRT300N como nodo central, permitiendo la conexión entre los dispositivos y el servidor.
 
-Dispositivos de red
-
-WRT300N (Router Inalámbrico)
-
-Server-PT (Servidor para DNS y DHCP)
-
-Cable-Modem-PT (Conexión a Internet)
-
-Cloud-PT (Simulación de la red WAN)
-
-Tipos de Redes
-
-Se configuró una WLAN (Red de Área Local Inalámbrica) para la conectividad inalámbrica de los dispositivos.
-
-Topología de la Red
-
-Se implementó una topología en árbol, con el router WRT300N como nodo central, permitiendo la conexión entre los dispositivos y el servidor.
-
-Arquitecturas y Servicios
-
+## Arquitecturas y Servicios
 Los siguientes servicios de red se configuraron para optimizar el funcionamiento:
 
-DNS (Sistema de Nombres de Dominio): Traducción de www.netflix.com a direcciones IP.
+- **DNS (Sistema de Nombres de Dominio):** Traducción de `www.netflix.com` a direcciones IP.
+- **DHCP (Protocolo de Configuración Dinámica de Host):** Asignación automática de direcciones IP.
 
-DHCP (Protocolo de Configuración Dinámica de Host): Asignación automática de direcciones IP.
+## Protocolos y Modelos
+La configuración de la red sigue el modelo **TCP/IP**, utilizando:
 
-Protocolos y Modelos
+- **Protocolo IP (Internet Protocol):** Identificación y direccionamiento de dispositivos.
+- **Protocolo TCP (Transmission Control Protocol):** Transmisión confiable de datos.
 
-La configuración de la red sigue el modelo TCP/IP, utilizando:
+## Metodología
 
-Protocolo IP (Internet Protocol): Identificación y direccionamiento de dispositivos.
+### Configuración del Router WRT300N
+- Creación de un **SSID** para la WLAN.
+- Activación de **DHCP** para asignación dinámica de IPs.
 
-Protocolo TCP (Transmission Control Protocol): Transmisión confiable de datos.
+### Configuración del Servidor
+- Implementación del servicio **DNS** para resolver `www.netflix.com`.
+- Activación del servicio **DHCP**.
 
-Metodología
+### Pruebas y Verificación
+- Comprobación de conectividad entre dispositivos y router.
+- Validación de resolución **DNS** accediendo a `www.netflix.com` en un navegador de Packet Tracer.
+- Verificación de asignación correcta de **IPs** mediante **DHCP**.
 
-Configuración del Router WRT300N
-
-Creación de un SSID para la WLAN.
-
-Activación de DHCP para asignación dinámica de IPs.
-
-Configuración del Servidor
-
-Implementación del servicio DNS para resolver www.netflix.com.
-
-Activación del servicio DHCP.
-
-Pruebas y Verificación
-
-Comprobación de conectividad entre dispositivos y router.
-
-Validación de resolución DNS accediendo a www.netflix.com en un navegador de Packet Tracer.
-
-Verificación de asignación correcta de IPs mediante DHCP.
-
-Resultados y Discusión
-
+## Resultados y Discusión
 Durante la implementación se identificaron los siguientes retos:
 
-Configuración del servidor DNS: Se resolvió validando la correspondencia entre nombres de dominio y direcciones IP.
+- **Configuración del servidor DNS:** Se resolvió validando la correspondencia entre nombres de dominio y direcciones IP.
+- **Conectividad de la red inalámbrica:** Se optimizó ajustando la configuración del router.
 
-Conectividad de la red inalámbrica: Se optimizó ajustando la configuración del router.
+## Conclusiones
+Se logró diseñar e implementar una red doméstica funcional y estable, permitiendo la conexión a Netflix sin interrupciones. La simulación en **CISCO Packet Tracer** validó el correcto funcionamiento de la configuración de dispositivos, servicios y protocolos.
 
-Conclusiones
-
-Se logró diseñar e implementar una red doméstica funcional y estable, permitiendo la conexión a Netflix sin interrupciones. La simulación en CISCO Packet Tracer validó el correcto funcionamiento de la configuración de dispositivos, servicios y protocolos.
-
-Referencias
-
-[1] CISCO Packet Tracer Documentation.
-[2] Material de clase sobre redes y protocolos.
-[3] "Crear una simple red en Cisco Packet Tracer," Código Electrónica, 23 de julio de 2023. [En línea]. Disponible en: https://codigoelectronica.com/
-
+## Referencias
+1. CISCO Packet Tracer Documentation.
+2. Material de clase sobre redes y protocolos.
+3. "Crear una simple red en Cisco Packet Tracer," Código Electrónica, 23 de julio de 2023. [En línea]. Disponible en: [https://codigoelectronica.com/](https://codigoelectronica.com/)
