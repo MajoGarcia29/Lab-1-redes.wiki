@@ -66,4 +66,4 @@ La implementación de la red doméstica permitió garantizar una conexión estab
 - **CISCO Packet Tracer Documentation**
 - **Material de clase sobre redes y protocolos**
 - **Guías de configuración de dispositivos en curso Getting started with Packet Tracer**
-- **O. (2023, julio 23). "Crear una simple red en Cisco Packet Tracer," Código Electrónica. [Online]. Available: https://codigoelectronica.com/**
+- **(2023, julio 23). "Crear una simple red en Cisco Packet Tracer," Código Electrónica. [Online]. Available: https://codigoelectronica.com/**
