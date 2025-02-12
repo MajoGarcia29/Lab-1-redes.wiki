@@ -45,12 +45,12 @@ Se utilizó el modelo **TCP/IP**, el cual define los protocolos de comunicación
 - Se activó **DHCP** para la asignación de direcciones IP dinámicas.
 
 ### 2. Configuración del Servidor
-- Se implementó el servicio **DNS** para resolver `netflix.com`.
+- Se implementó el servicio **DNS** para resolver `www.netflix.com`.
 - Se activó **DHCP** para gestionar direcciones IP.
 
 ### 3. Pruebas y Verificación
 - Se verificó la conectividad entre los dispositivos y el router.
-- Se probó la resolución **DNS** accediendo a `netflix.com` desde un navegador en Packet Tracer.
+- Se probó la resolución **DNS** accediendo a `www.netflix.com` desde un navegador en Packet Tracer.
 - Se comprobó la asignación correcta de direcciones **IP** mediante **DHCP**.
 
 ## Desafíos y Soluciones
@@ -65,4 +65,5 @@ La implementación de la red doméstica permitió garantizar una conexión estab
 ## Referencias
 - **CISCO Packet Tracer Documentation**
 - **Material de clase sobre redes y protocolos**
-- **Guías de configuración de dispositivos en Packet Tracer**
+- **Guías de configuración de dispositivos en curso Getting started with Packet Tracer**
+- **O. (2023, julio 23). "Crear una simple red en Cisco Packet Tracer," Código Electrónica. [Online]. Available: https://codigoelectronica.com/**
