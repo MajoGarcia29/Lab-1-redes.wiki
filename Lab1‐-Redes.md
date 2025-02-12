@@ -52,6 +52,7 @@ La configuración de la red sigue el modelo **TCP/IP**, utilizando:
 - Comprobación de conectividad entre dispositivos y router.
 - Validación de resolución **DNS** accediendo a `www.netflix.com` en un navegador de Packet Tracer.
 - Verificación de asignación correcta de **IPs** mediante **DHCP**.
+- Modificación de la interfaz web: Se accedió al código HTML de la página de Netflix desde el servidor(ServerPT) para analizar su estructura y realizar ajustes en la presentación de ciertos elementos al momento de ingresar a la pagina.
 
 ## Resultados y Discusión
 Durante la implementación se identificaron los siguientes retos:
