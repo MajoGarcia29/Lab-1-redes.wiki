@@ -1,69 +1,96 @@
-# Documentación del Laboratorio: Implementación de Red Doméstica para Anita Pérez
+Implementación de Red Doméstica para Anita Pérez
 
-## Introducción
-Este documento describe el desarrollo de una red doméstica para Anita Pérez y su familia, permitiéndoles acceder a Netflix desde sus computadoras personales y teléfonos celulares. La implementación se realizó utilizando **CISCO Packet Tracer** y se documentan los elementos de red, tipos de redes, topologías, arquitecturas, servicios y protocolos utilizados.
+Resumen
 
-## Objetivo
-Diseñar e implementar una red doméstica eficiente que garantice el acceso estable y seguro a Netflix para todos los dispositivos de la familia de Anita Pérez.
+Este documento describe el diseño e implementación de una red doméstica para la familia de Anita Pérez, garantizando el acceso estable y seguro a Netflix desde sus dispositivos. La implementación se realizó mediante CISCO Packet Tracer, aplicando conceptos de redes, topologías, arquitecturas, servicios y protocolos. Se presentan los procedimientos seguidos, los retos enfrentados y las soluciones adoptadas.
 
-## Elementos de la Red
-Para la configuración de la red se utilizaron los siguientes dispositivos y elementos:
+Introducción
 
-### Dispositivos finales:
-- Laptop-PT
-- PC-PT
-- SMARTPHONE-PT
+El acceso a servicios de streaming en el hogar requiere una infraestructura de red eficiente. Este proyecto tiene como objetivo diseñar y configurar una red doméstica con conectividad inalámbrica, asegurando estabilidad y seguridad en la conexión a Netflix. Se utilizó CISCO Packet Tracer para simular y verificar el correcto funcionamiento de la red.
 
-### Dispositivos de red:
-- **WRT300N** (Router Inalámbrico)
-- **Server-PT** (Servidor para DNS y DHCP)
-- **Cable-Modem-PT** (Conexión a Internet)
-- **Cloud-PT** (Simulación de la red WAN)
+Elementos de la Red
 
-## Tipos de Redes
-Se configuró una **WLAN (Red de Área Local Inalámbrica)** para proporcionar conectividad vía WiFi a los dispositivos de la familia.
+La red se conforma de los siguientes dispositivos:
 
-## Topología de la Red
-Se utilizó una **topología en árbol**, donde el router WRT300N actúa como nodo central, distribuyendo la conexión a los dispositivos finales y al servidor de red.
+Dispositivos finales
 
-## Arquitecturas y Servicios
-Para facilitar la navegación en Netflix, se implementaron los siguientes servicios de red:
+Laptop-PT
 
-- **DNS (Sistema de Nombres de Dominio):** Traduce la dirección `www.netflix.com` en direcciones IP.
-- **DHCP (Protocolo de Configuración Dinámica de Host):** Asigna direcciones IP automáticamente a los dispositivos.
+PC-PT
 
-## Protocolos y Modelos
-Se utilizó el modelo **TCP/IP**, el cual define los protocolos de comunicación en la red. Dentro de este modelo, se emplearon:
+SMARTPHONE-PT
 
-- **Protocolo IP (Internet Protocol):** Para la identificación y dirección de los dispositivos.
-- **Protocolo TCP (Transmission Control Protocol):** Para la transmisión fiable de datos.
+Dispositivos de red
 
-## Desarrollo de la Solución
+WRT300N (Router Inalámbrico)
 
-### 1. Configuración del Router WRT300N
-- Se estableció un **SSID** para la WLAN.
-- Se activó **DHCP** para la asignación de direcciones IP dinámicas.
+Server-PT (Servidor para DNS y DHCP)
 
-### 2. Configuración del Servidor
-- Se implementó el servicio **DNS** para resolver `www.netflix.com`.
-- Se activó **DHCP** para gestionar direcciones IP.
+Cable-Modem-PT (Conexión a Internet)
 
-### 3. Pruebas y Verificación
-- Se verificó la conectividad entre los dispositivos y el router.
-- Se probó la resolución **DNS** accediendo a `www.netflix.com` desde un navegador en Packet Tracer.
-- Se comprobó la asignación correcta de direcciones **IP** mediante **DHCP**.
+Cloud-PT (Simulación de la red WAN)
 
-## Desafíos y Soluciones
-Algunos de los retos encontrados durante la implementación fueron:
+Tipos de Redes
 
-- **Configuración del servidor DNS:** Se solucionó verificando la correspondencia entre nombres de dominio y direcciones IP.
-- **Conectividad de la red inalámbrica:** Se optimizó ajustando los parámetros del router.
+Se configuró una WLAN (Red de Área Local Inalámbrica) para la conectividad inalámbrica de los dispositivos.
 
-## Conclusiones
-La implementación de la red doméstica permitió garantizar una conexión estable y eficiente para la navegación en Netflix. Se logró una configuración funcional en **CISCO Packet Tracer** aplicando conocimientos sobre redes, topologías y protocolos.
+Topología de la Red
 
-## Referencias
-- **CISCO Packet Tracer Documentation**
-- **Material de clase sobre redes y protocolos**
-- **Guías de configuración de dispositivos en curso Getting started with Packet Tracer**
-- **(2023, julio 23). "Crear una simple red en Cisco Packet Tracer," Código Electrónica. [Online]. Available: https://codigoelectronica.com/**
+Se implementó una topología en árbol, con el router WRT300N como nodo central, permitiendo la conexión entre los dispositivos y el servidor.
+
+Arquitecturas y Servicios
+
+Los siguientes servicios de red se configuraron para optimizar el funcionamiento:
+
+DNS (Sistema de Nombres de Dominio): Traducción de www.netflix.com a direcciones IP.
+
+DHCP (Protocolo de Configuración Dinámica de Host): Asignación automática de direcciones IP.
+
+Protocolos y Modelos
+
+La configuración de la red sigue el modelo TCP/IP, utilizando:
+
+Protocolo IP (Internet Protocol): Identificación y direccionamiento de dispositivos.
+
+Protocolo TCP (Transmission Control Protocol): Transmisión confiable de datos.
+
+Metodología
+
+Configuración del Router WRT300N
+
+Creación de un SSID para la WLAN.
+
+Activación de DHCP para asignación dinámica de IPs.
+
+Configuración del Servidor
+
+Implementación del servicio DNS para resolver www.netflix.com.
+
+Activación del servicio DHCP.
+
+Pruebas y Verificación
+
+Comprobación de conectividad entre dispositivos y router.
+
+Validación de resolución DNS accediendo a www.netflix.com en un navegador de Packet Tracer.
+
+Verificación de asignación correcta de IPs mediante DHCP.
+
+Resultados y Discusión
+
+Durante la implementación se identificaron los siguientes retos:
+
+Configuración del servidor DNS: Se resolvió validando la correspondencia entre nombres de dominio y direcciones IP.
+
+Conectividad de la red inalámbrica: Se optimizó ajustando la configuración del router.
+
+Conclusiones
+
+Se logró diseñar e implementar una red doméstica funcional y estable, permitiendo la conexión a Netflix sin interrupciones. La simulación en CISCO Packet Tracer validó el correcto funcionamiento de la configuración de dispositivos, servicios y protocolos.
+
+Referencias
+
+[1] CISCO Packet Tracer Documentation.
+[2] Material de clase sobre redes y protocolos.
+[3] "Crear una simple red en Cisco Packet Tracer," Código Electrónica, 23 de julio de 2023. [En línea]. Disponible en: https://codigoelectronica.com/
+
