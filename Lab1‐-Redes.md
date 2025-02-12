@@ -109,3 +109,8 @@ Se logró diseñar e implementar una red doméstica funcional y estable, permiti
 2. Material de clase sobre redes y protocolos.  
 3. "Crear una simple red en Cisco Packet Tracer", NetAcad. [En línea]. Disponible en: https://www.netacad.com/learning-collections/cisco-packet-tracer.com/  
 4. Código Electrónica, 23 de julio de 2023. [En línea]. Disponible en: https://codigoelectronica.com/  
+
+**Autores:**  
+- **María José García**  
+- **Juan Diego Rojas**  
+- **Santiago Torres** 
