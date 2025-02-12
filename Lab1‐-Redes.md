@@ -57,9 +57,9 @@ La configuración de la red sigue el modelo **TCP/IP**, utilizando:
 Durante la implementación se identificaron los siguientes retos:
 
 - **Configuración del servidor DNS:** Inicialmente, la resolución de nombres no funcionaba correctamente. Se solucionó verificando la configuración del servidor y asegurando que las direcciones IP asignadas correspondieran a la tabla de nombres de dominio.
-- **Conectividad de la red inalámbrica:** Se optimizó ajustando la configuración del router.
+- **Conectividad de la red inalámbrica:** Se presentaron problemas de conectividad en ciertos dispositivos debido a una configuración incorrecta del SSID y parámetros de seguridad. Se resolvió asegurando que todos los dispositivos estuvieran correctamente configurados para conectarse a la red.
 
-## Conclusiones
+## Conclusiones(●'◡'●)
 Se logró diseñar e implementar una red doméstica funcional y estable, permitiendo la conexión a Netflix sin interrupciones. La simulación en **CISCO Packet Tracer** validó el correcto funcionamiento de la configuración de dispositivos, servicios y protocolos.
 
 ## Referencias
