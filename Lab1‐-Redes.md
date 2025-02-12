@@ -1,4 +1,4 @@
-# Documentación del Laboratorio: Implementación de Red Doméstica para Anita Pérez
+# # # Documentación del Laboratorio: Implementación de Red Doméstica para Anita Pérez
 
 ## Introducción
 Este documento describe el desarrollo de una red doméstica para Anita Pérez y su familia, permitiéndoles acceder a Netflix desde sus computadoras personales y teléfonos celulares. La implementación se realizó utilizando **CISCO Packet Tracer** y se documentan los elementos de red, tipos de redes, topologías, arquitecturas, servicios y protocolos utilizados.
