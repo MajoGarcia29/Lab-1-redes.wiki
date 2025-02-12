@@ -56,7 +56,7 @@ La configuración de la red sigue el modelo **TCP/IP**, utilizando:
 ## Resultados y Discusión
 Durante la implementación se identificaron los siguientes retos:
 
-- **Configuración del servidor DNS:** Se resolvió validando la correspondencia entre nombres de dominio y direcciones IP.
+- **Configuración del servidor DNS: Inicialmente, la resolución de nombres no funcionaba correctamente. Se solucionó verificando la configuración del servidor y asegurando que las direcciones IP asignadas correspondieran a la tabla de nombres de dominio.
 - **Conectividad de la red inalámbrica:** Se optimizó ajustando la configuración del router.
 
 ## Conclusiones
