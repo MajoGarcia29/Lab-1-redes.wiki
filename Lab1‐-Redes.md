@@ -111,6 +111,6 @@ Se logró diseñar e implementar una red doméstica funcional y estable, permiti
 4. Código Electrónica, 23 de julio de 2023. [En línea]. Disponible en: https://codigoelectronica.com/  
 
 **Autores:**  
-- **María José García**  
-- **Juan Diego Rojas**  
-- **Santiago Torres** 
+**María José García Castañeda**  
+**Juan Diego Rojas Espitia**  
+**Santiago Torres Porras** 
